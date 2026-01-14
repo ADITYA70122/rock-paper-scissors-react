@@ -1,0 +1,104 @@
+/* Page background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+}
+
+/* Main container */
+.container {
+  background-color: #1e1e1e;
+  width: 340px;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #333;
+}
+
+/* Heading */
+.container h1 {
+  margin-bottom: 15px;
+}
+
+/* Score board */
+.score-board {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* Buttons container */
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Game buttons */
+.buttons button {
+  padding: 10px;
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #3b82f6; /* blue */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Different colors for each button (optional) */
+.buttons button:nth-child(1) {
+  background-color: #ef4444; /* red */
+}
+
+.buttons button:nth-child(2) {
+  background-color: #22c55e; /* green */
+}
+
+.buttons button:nth-child(3) {
+  background-color: #f59e0b; /* orange */
+}
+
+.buttons button:hover {
+  opacity: 0.85;
+}
+
+/* Result box */
+.result-box {
+  padding: 12px;
+  margin-bottom: 15px;
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  border-radius: 5px;
+}
+
+.result-box p {
+  margin: 5px 0;
+}
+
+.result-box h2 {
+  margin: 8px 0;
+}
+
+/* Reset button */
+.reset-btn {
+  padding: 10px;
+  width: 100%;
+  font-size: 14px;
+  color: #ffffff;
+  background-color: #6b7280; /* gray */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  opacity: 0.85;
+}
